@@ -1,8 +1,25 @@
 {
   "name": "vite_react_shadcn_ts",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
+  "description": "Provide the Application of the Virtual Workout assistant system",
+  "keywords": [
+    "npm",
+    "workout",
+    "git"
+  ],
+  "homepage": "https://github.com/ShivamMathtech/WorkoutSystem#readme",
+  "bugs": {
+    "url": "https://github.com/ShivamMathtech/WorkoutSystem/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShivamMathtech/WorkoutSystem.git"
+  },
+  "license": "MIT",
+  "author": "Shivam Singh",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
